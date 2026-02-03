@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edwin & Luisa - Nuestra Boda</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes:wght@400&family=Playfair+Display:wght@300;400;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="#hero" class="logo">Carlos y Melisa</a>
+            <button class="hamburger" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" onclick="closeMenu()">Inicio</a></li>
+                <li><a href="#story" onclick="closeMenu()">Nuestra Historia</a></li>
+                <li><a href="#events" onclick="closeMenu()">Eventos</a></li>
+                <li><a href="#dress-code" onclick="closeMenu()">Código de Vestimenta</a></li>
+                <li><a href="#rsvp" onclick="closeMenu()">RSVP</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="animate-left">Carlos y Melisa</h1>
+            <p class="subtitl animate-left">¡Nos casamos!</p>
+                <img  src="./Assets/imagenes/imgHero.jpg" alt="Carlos y Melisa" class="couple-photo">
+            <p class="animate-left" style="font-style: italic; font-size: 1.1rem; margin-top: 1rem;">
+                Hoy empieza la mejor historia jamás escrita, la nuestra.
+            </p>
+        </div>
+        
+        <!-- Decorative elements -->
+        <div class="floral-decoration top-left">
+            <svg viewBox="0 0 200 200">
+                <path d="M100 20 Q120 40 140 60 Q120 80 100 100 Q80 80 60 60 Q80 40 100 20z"/>
+                <path d="M60 60 Q40 80 20 100 Q40 120 60 140 Q80 120 100 100 Q80 80 60 60z"/>
+                <path d="M140 60 Q160 80 180 100 Q160 120 140 140 Q120 120 100 100 Q120 80 140 60z"/>
+            </svg>
+        </div>
+        <div class="floral-decoration bottom-right">
+            <svg viewBox="0 0 200 200">
+                <path d="M100 20 Q120 40 140 60 Q120 80 100 100 Q80 80 60 60 Q80 40 100 20z"/>
+                <path d="M60 60 Q40 80 20 100 Q40 120 60 140 Q80 120 100 100 Q80 80 60 60z"/>
+                <path d="M140 60 Q160 80 180 100 Q160 120 140 140 Q120 120 100 100 Q120 80 140 60z"/>
+            </svg>
+        </div>
+    </section>
+
+            <!-- Audio Section -->
+        <section class="audio-section">
+            <div class="audio-player">
+                <h3>Disfruta la música</h3>
+                <p>Reproduce la melodía mientras te revelamos cada detalle de nuestro día especial</p>
+                <audio controls style="width: 100%; margin-top: 1rem;">
+                    <source src="./Assets/audio/audio1.mp3" type="audio/wav">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+            </div>
+        </section>
+
+    <!-- Countdown -->
+    <section class="section">
+        <div class="countdown">
+            <h3>Cuenta Regresiva</h3>
+            <div class="countdown-timer" id="countdown">
+                <div class="time-unit">
+                    <span class="time-number" id="days">0</span>
+                    <span class="time-label">días</span>
+                </div>
+                <div class="time-unit">
+                    <span class="time-number" id="hours">0</span>
+                    <span class="time-label">horas</span>
+                </div>
+                <div class="time-unit">
+                    <span class="time-number" id="minutes">0</span>
+                    <span class="time-label">minutos</span>
+                </div>
+                <div class="time-unit">
+                    <span class="time-number" id="seconds">0</span>
+                    <span class="time-label">segundos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+<!-- Story Section -->
+<section class="section section-alt section-with-floral-frame" id="story">
+
+    <h2>Nuestra Historia</h2>
+    <div class="story-content">
+        <p>Hace tres años, dos caminos se cruzaron y desde entonces hemos compartido sueños, retos y alegrías.</p>
+        
+        <p>La vida nos ha mostrado que el amor verdadero se construye día a día, con paciencia y comprensión.</p>
+        
+        <p>Cada uno aporta su esencia: ella, con su ternura y empatía; yo, con mi energía y optimismo. Juntos, hemos aprendido a valorar los pequeños momentos y a crecer como pareja.</p>
+        
+        <p>Hoy, queremos dar el siguiente paso y celebrar el inicio de una nueva etapa juntos.</p>
+        
+        <p><strong>El 05 de diciembre deseamos compartir nuestra felicidad y este gran día con quienes han sido parte fundamental de nuestra historia.</strong></p>
+    </div>
+</section>
+
+
+
+    <!-- Events Section -->
+    <section class="section" id="events">
+        <h2>Eventos</h2>
+        <div class="events-container">
+            <!-- Ceremony -->
+            <div class="event-card">
+                <div class="event-icon">
+                    <i class="fas fa-church"></i>
+                </div>
+                <h3>Ceremonia</h3>
+                <div class="event-time">2:00 P.M.</div>
+                <div class="event-location">
+                    <strong>Parroquia La Purísima Concepción</strong><br>
+                    Loma el Chocho<br>
+                    Cl. 36 Sur #23 - 15<br>
+                    Envigado, Antioquia
+                </div>
+                <a href="#" class="btn">Cómo llegar</a>
+            </div>
+
+            <!-- Reception -->
+            <div class="event-card">
+                <div class="event-icon">
+                    <i class="fas fa-glass-cheers"></i>
+                </div>
+                <h3>Recepción</h3>
+                <div class="event-time">4:00 P.M.</div>
+                <div class="event-location">
+                    <strong>Fábula Campestre</strong><br>
+                    Loma del Escobero<br>
+                    Cl. 36 C Sur # 6 400<br>
+                    Envigado, Antioquia
+                </div>
+                <a href="#" class="btn">Cómo llegar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dress Code -->
+    <section class="section section-alt" id="dress-code">
+        <h2>Código de Vestimenta</h2>
+        <div class="dress-code">
+            <h3>Etiqueta</h3>
+            <div class="dress-icons">
+                <div class="dress-icon">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <div class="dress-icon">
+                    <i class="fas fa-female"></i>
+                </div>
+            </div>
+            <p><strong>Se reservan los colores blanco y café</strong></p>
+            <div class="color-palette">
+                <div class="color-circle" style="background-color: white;"></div>
+                <div class="color-circle" style="background-color: #f5deb3;"></div>
+                <div class="color-circle" style="background-color: #deb887;"></div>
+                <div class="color-circle" style="background-color: #cd853f;"></div>
+                <div class="color-circle" style="background-color: #8b4513;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+<section class="section" id="gallery">
+    <h2>Nuestros Momentos</h2>
+    <div class="carousel-container">
+        <div class="carousel">
+            <img src="./Assets/imagenes/foto1.jpeg" alt="foto1">
+            <img src="./Assets/imagenes/foto2.jpeg" alt="foto2">
+            <img src="./Assets/imagenes/foto3.jpeg" alt="foto3">
+            <img src="./Assets/imagenes/foto4.jpeg" alt="foto4">
+        </div>
+    </div>
+</section>
+
+    <!-- RSVP Section -->
+    <section class="rsvp-section" id="rsvp">
+        <h2>Lluvia de sobres</h2>
+        <div class="rsvp-content">
+            <p>¡Nos encantaría contar contigo!</p>
+            <p>Y nos encantaría tener el honor de contar con tu valiosa presencia</p>
+            <a href="#" class="btn btn-light">Confirmar asistencia</a>
+            <p style="margin-top: 2rem; font-style: italic;">Te esperamos</p>
+        </div>
+    </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
